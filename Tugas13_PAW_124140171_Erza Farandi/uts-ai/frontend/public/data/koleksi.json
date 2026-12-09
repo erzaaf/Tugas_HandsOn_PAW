@@ -1,0 +1,91 @@
+[
+  {
+    "id": "1",
+    "judul": "Rendang",
+    "kategori": "Lauk pauk",
+    "daerahAsal": "Sumatera Barat",
+    "waktuMasak": "3 jam",
+    "tingkatKesulitan": "Sulit"
+  },
+
+  {
+    "id": "2",
+    "judul": "Pempek",
+    "kategori": "Makanan kering",
+    "daerahAsal": "Sumatera Selatan",
+    "waktuMasak": "1 jam",
+    "tingkatKesulitan": "Sedang"
+  },
+
+  {
+    "id": "3",
+    "judul": "Gado gado",
+    "kategori": "Sayuran",
+    "daerahAsal": "Jakarta",
+    "waktuMasak": "30 menit",
+    "tingkatKesulitan": "Mudah"
+  },
+
+  {
+    "id": "4",
+    "judul": "Papeda kuah kuning",
+    "kategori": "Makanan berkuah",
+    "daerahAsal": "Papua",
+    "waktuMasak": "45 menit",
+    "tingkatKesulitan": "Sedang"
+  },
+
+  {
+    "id": "5",
+    "judul": "Rawon",
+    "kategori": "Makanan berkuah",
+    "daerahAsal": "Jawa Timur",
+    "waktuMasak": "90 menit",
+    "tingkatKesulitan": "Sedang"
+  },
+
+  {
+    "id": "6",
+    "judul": "Klepon",
+    "kategori": "Kue",
+    "daerahAsal": "Jawa",
+    "waktuMasak": "20 menit",
+    "tingkatKesulitan": "Mudah"
+  },
+
+  {
+    "id": "7",
+    "judul": "Ayam rica-rica",
+    "kategori": "Lauk pauk",
+    "daerahAsal": "Sulawesi Utara",
+    "waktuMasak": "40 menit",
+    "tingkatKesulitan": "Sedang"
+  },
+
+  {
+    "id": "8",
+    "judul": "Urap Sayur",
+    "kategori": "Sayuran",
+    "daerahAsal": "Jawa",
+    "waktuMasak": "30 menit",
+    "tingkatKesulitan": "Mudah"
+  },
+
+  {
+    "id": "9",
+    "judul": "Kue Putu",
+    "kategori": "Kue",
+    "daerahAsal": "Jawa",
+    "waktuMasak": "10 menit",
+    "tingkatKesulitan": "Mudah"
+  },
+
+  {
+    "id": "10",
+    "judul": "Sayur Lodeh",
+    "kategori": "Sayuran",
+    "daerahAsal": "Jawa Tengah",
+    "waktuMasak": "40 menit",
+    "tingkatKesulitan": "Mudah"
+  }
+]

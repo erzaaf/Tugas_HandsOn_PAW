@@ -1,0 +1,112 @@
+.formulir {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.formulir h1 {
+  text-align: center;
+}
+
+.formulir label {
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+.formulir input,
+.formulir select,
+.formulir textarea {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #c4c4c4;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.formulir [role='alert'] {
+  margin: 0;
+  color: #b42318;
+  font-size: 0.9rem;
+}
+
+.aksi-ai {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.formulir button {
+  align-self: center;
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.5rem;
+  border: 0;
+  border-radius: 6px;
+  background: #1f2328;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.formulir button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.formulir .tombol-ai {
+  align-self: flex-start;
+  margin-top: 0;
+  background: #1d4ed8;
+}
+
+.formulir .tombol-batal {
+  align-self: flex-start;
+  margin-top: 0;
+  background: #b42318;
+}
+
+.status-ai {
+  margin: 0.25rem 0 0;
+  color: #1d4ed8;
+  font-size: 0.9rem;
+}
+
+.kotak-ai {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 0.5rem;
+  padding: 0.85rem;
+  border: 1px solid #93c5fd;
+  border-radius: 8px;
+  background: #eff6ff;
+}
+
+.label-ai {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #1d4ed8;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.info-ai {
+  margin: 0.25rem 0 0;
+  font-size: 0.92rem;
+}
+
+.peringatan-ai {
+  margin: 0;
+  color: #b45309;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .formulir button {
+    align-self: stretch;
+  }
+}
